@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.2.0
+Type=Application
+Name=Healthy Weight Test
+Comment=Test your healthy test
+Exec=python3 /usr/share/Healthy_Weight_Test/Healthy_Weight_Test.py
+Icon=/usr/share/pixmaps/r1.png
+Terminal=false
+Categories=Utility;Science;Health;
+
+

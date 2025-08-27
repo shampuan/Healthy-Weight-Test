@@ -1,0 +1,11 @@
+Package: healthy-weight-test
+Version: 1.2.1
+Section: science
+Priority: optional
+Architecture: all
+Depends: python3, python3-pyqt5
+Maintainer: A. Serhat KILICOGLU <github.com/shampuan>
+Description: Healthy Weight Test Application
+ This program calculates Body Mass Index (BMI) using data such as age, height,
+ and weight, and provides personalized recommendations about general health status.
+ Turkish and English language support is available.
